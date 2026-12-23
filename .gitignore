@@ -1,0 +1,15 @@
+.build/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+*.autosave
+*.wav
+*.mp3
+*.flac
+*.als
+*.zip
