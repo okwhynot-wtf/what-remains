@@ -19,12 +19,7 @@ Start with the **[study score](pdf/Study.pdf)**. Its introduction follows one li
 | [Double bass](pdf/Double%20bass.pdf) | Four pizzicato and two bowed parts | A4 · 11 pages |
 
 The contents pages are linked. For printing one part at a time, choose the numbered folders below. The [first reading notes](docs/Reading.md) give instrument ranges, pedal suggestions and passages to try together.
-
-## The bass line
-
-In 01, 03, 05 and 08 the plucked bass has its own part in the full score. It first enters in bars 8, 18, 9 and 12 respectively. The bass in 06 and 09 remains bowed. The other four pieces keep their original forces. Use the full scores to follow the ensemble recording. The separate piano book is a reduction for solo performance.
-
-The [four MIDI performances](performance/bass/) include the tempo maps and expressive timing. Each accompanying JSON file gives the score position, timing, pitch and level of each pluck. The MIDI uses sounding pitch. The double bass part is written an octave higher.
+  
 
 ## The ten pieces
 
